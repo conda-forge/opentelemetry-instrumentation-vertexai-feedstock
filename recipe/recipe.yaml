@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-vertexai
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_vertexai-${{ version }}.tar.gz
-  sha256: 3ba6e228b23f62e772b7f1d52b5b05e14e2f8a762de2ee383fed548b94572f89
+  sha256: 0012fe6af5ef1bc3f93850a9f602363d669cad2a1167b11b7a6281bb20e835c7
 
 build:
   number: 0
